@@ -1,0 +1,17 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017
+      database: ffmpeg
+  servlet:
+    multipart:
+      max-file-size: 200MB
+      max-request-size: 200MB
+
+
+application:
+  working-directory: "/Users/gupta/Desktop/data/"
+
+google:
+  credentials:
+    path: ${GOOGLE_CREDENTIALS_PATH:google-json/whilterai-401810-9941c71a7c14.json}
